@@ -1,0 +1,11 @@
+-------------PAGE OBJECT MODEL-------
+
+Test case
+-----
+Locators
+test methods -------- Code-------valiodations + Actions
+
+2) Approches to create page object classed
+--------------
+1) without using PageFactory
+2) Using PageFactory

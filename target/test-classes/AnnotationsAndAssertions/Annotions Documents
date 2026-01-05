@@ -1,0 +1,58 @@
+Annotaions and Assertions
+
+Types of annotion
+
+@BeforeMethod and @AfterMethod
+@BeforeClass and @AfterClass
+@BeforeTest and @AfterTest
+@BeforeSuit and @AfterSuit
+
+TC1-
+1) Login @BeforeMethod
+2) Search --@Test
+3) Logout -- @AfterMethod
+4) login
+5) Search
+6) Logout
+
+TC2-
+1) Login -- @BeforeClass //login executed at once before class starting the @test, no repetation, but it is single class level
+2) Search --@Test
+3) Adv search -- @Test
+4) Logout  @AfterClass // execute after completion the class(means after excuting all the test method)
+
+
+/* 1) Login @BeforeMethod// it will execute multiple times before executing every test method in the class.
+ * 2) Search --@Test
+ * 3) Logout -- @AfterMethod // it will execute multiple times after completion every test method in the class.
+ * 
+ * When having @BeforeMethod and @AfterMethod-- execute no. of @test test case passed and only on console windom only 2 or given annotations method is passed
+ * because validation provided in the only test method.
+ * Example--- PASSED: Annotations.AnnotationsDemo1.adbSearch
+			  PASSED: Annotations.AnnotationsDemo1.search
+ * 
+ 
+ 	-----@BeforeTest and @AfterTest----
+ 	It will executed at once when combination of no. of class with multiple test cases run, it is multiple class level
+ 	<suit name="mysuite">
+ 		<test name="mytest1">
+ 			<classes> 
+ 				<class name="xyz"/>
+ 			</classes> 
+ 		</test>
+ 		
+ 		<test name="mytest2">
+ 			<classes> 
+ 				<class name="abc"/>
+ 			</classes> 
+ 		</test>
+ 	</suit
+ */
+ ---------------------------------------
+    Assertion
+    types 2
+    1) Hard assertions -
+    it is direct access from the assert class and Hard assertions-if assertion is passed then rest of executed if failed no code executed after failed
+    2) soft assertions
+    access from the object of the softassert class
+    

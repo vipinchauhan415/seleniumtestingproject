@@ -1,0 +1,13 @@
+Parameterization------
+-----------------
+1) @DataProvider -- data driven testing
+2) using xml file-- parallel testing
+
+parallel testing using xml file
+------------------------
+Step 1) created test case
+Step 2) Created xml file to run the test case
+Step 3) passed browser name parameter from xml file and received in Setup() method
+Step 4) Execute test case on chrome, firefox & edge(Serial execution)
+Step 5) Execute test case on chrome, firefox & edge(parallel execution) by putting in <suite thread-count="5" parallel="tests">
+all the browser launch at the same time.
